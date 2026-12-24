@@ -3,14 +3,16 @@
 <head>
 <title>Selected Software Case Studies — Fahad Ibrahim</title>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="manifest" href="/site.webmanifest" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="description" content="Production case studies from Fahad Ibrahim: BugSmasher, RollON, JG Mart, Insectiles. Metrics, decisions, outcomes." />
+<meta name="description" content="Production case studies from Fahad Ibrahim: BugSmasher, RollON, JG Mart, Emberfall, Insectiles. Metrics, decisions, outcomes." />
 <meta name="theme-color" content="#09090b" />
 <!-- Open Graph -->
 <meta property="og:url" content="https://fahadibrahim93.github.io/case-studies.html" />
-<meta property="og:description" content="Production case studies: BugSmasher, RollON, JG Mart. Metrics, decisions, outcomes." />
+<meta property="og:description" content="Production case studies: BugSmasher, RollON, JG Mart, Emberfall. Metrics, decisions, outcomes." />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:description" content="Production case studies: BugSmasher, RollON, JG Mart, Insectiles. Metrics, architecture decisions, outcomes." />
+<meta name="twitter:image" content="https://fahadibrahim93.github.io/images/og.png" />
+<meta name="twitter:description" content="Production case studies: BugSmasher, RollON, JG Mart, Emberfall, Insectiles. Metrics, architecture decisions, outcomes." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'" rel="stylesheet">
@@ -90,6 +92,10 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="Fahad Ibrahim — Full-Stack Developer Portfolio" />
 <link rel="canonical" href="https://fahadibrahim93.github.io/case-studies.html" />
+<meta property="og:title" content="Case Studies — Fahad Ibrahim | Hope Theory" />
+<meta property="og:description" content="Engineering case studies covering deployed demonstrations, prototypes, architecture, and technical decisions." />
+<meta property="og:type" content="website" />
+<meta name="color-scheme" content="dark" />
 </head>
 <body>
 <header>
@@ -128,21 +134,21 @@
       <picture>
         <source srcset="/images/case-studies/bugsmasher-800.webp" type="image/webp" media="(min-width: 800px)" />
         <source srcset="/images/case-studies/bugsmasher-400.webp" type="image/webp" />
-        <img src="/images/case-studies/bugsmasher-400.webp" alt="BugSmasher game interface showing arcade gameplay with scoreboard and accessibility controls" loading="lazy" width="1200" height="800" style="width: 100%; height: auto; display: block;" />
+        <img src="/images/case-studies/bugsmasher-400.webp" alt="BugSmasher game interface showing arcade gameplay with scoreboard and accessibility controls" loading="lazy" decoding="async" width="1200" height="800" style="width: 100%; height: auto; display: block;" />
       </picture>
     </div>
     <div class="metrics">
-      <div class="metric"><div class="val">2 wks</div><div class="lbl">Ship Time</div></div>
+      <div class="metric"><div class="val">PWA</div><div class="lbl">Offline-first</div></div>
       <div class="metric"><div class="val">16</div><div class="lbl">Achievements</div></div>
       <div class="metric"><div class="val">100%</div><div class="lbl">PWA Offline</div></div>
-      <div class="metric"><div class="val">678</div><div class="lbl">Tests</div></div>
+      <div class="metric"><div class="val">CI</div><div class="lbl">STATUS.md</div></div>
     </div>
-    <p>Built a production-ready arcade game with auth, XP progression, achievements, and global leaderboards. Offline-first PWA with cloud sync via Firebase.</p>
+    <p>Built a production-ready arcade game with auth, XP progression, achievements, and global leaderboards. Offline-first PWA with cloud sync via Firebase. Tests and CI are tracked in repo STATUS.md — not currently certified.</p>
     <ul>
       <li>Firebase auth with callable write paths and schema validation</li>
       <li>Server-authoritative leaderboards: one-time session tokens, replay-proof score submission</li>
-      <li>646 Vitest + 32 Firebase emulator/integration tests, 79% line coverage</li>
-      <li>Quality gates: lint, tests, production build — CI-ready</li>
+      <li>Verified against main (2026-10-22): 752/752 unit tests pass, 81.9% line coverage, and every workflow green — CI, CodeQL, Security Audit, Pages deploy, and Playwright E2E.</li>
+      <li>Quality gates exist in CI; do not treat older 678 / 5/5 Playwright figures as current</li>
     </ul>
     <div class="links">
       <a href="/article-bugsmasher-architecture.html">Read Technical Deep Dive</a>
@@ -158,12 +164,10 @@
       <picture>
         <source srcset="/images/case-studies/rollon-800.webp" type="image/webp" media="(min-width: 800px)" />
         <source srcset="/images/case-studies/rollon-400.webp" type="image/webp" />
-        <img src="/images/case-studies/rollon-400.webp" alt="RollON e-commerce storefront showing product catalog with cart and checkout flow" loading="lazy" width="1200" height="800" style="width: 100%; height: auto; display: block;" />
+        <img src="/images/case-studies/rollon-400.webp" alt="RollON e-commerce storefront showing product catalog with cart and checkout flow" loading="lazy" decoding="async" width="1200" height="800" style="width: 100%; height: auto; display: block;" />
       </picture>
     </div>
     <div class="metrics">
-      <div class="metric"><div class="val">117</div><div class="lbl">Tests</div></div>
-      <div class="metric"><div class="val">87%</div><div class="lbl">Coverage</div></div>
       <div class="metric"><div class="val">WCAG</div><div class="lbl">2.1 AA</div></div>
       <div class="metric"><div class="val">CI</div><div class="lbl">Green</div></div>
     </div>
@@ -171,7 +175,7 @@
     <ul>
       <li>Config-driven branding via centralized config — rebrand entire storefront in under an hour</li>
       <li>Zustand state management with persistent cart and auth</li>
-      <li>117 tests (106 unit + 11 Playwright E2E), 87% coverage, CI green</li>
+      <li>Unit and Playwright E2E tests</li>
       <li>CSP-hardened, accessible by design, deployed on Vercel</li>
     </ul>
     <div class="links">
@@ -182,13 +186,45 @@
   </div>
 
   <div class="case">
+    <h2>🚀 EMBERFALL</h2>
+    <div class="meta">Zero-build HTML5 arcade shooter · Vanilla JS + Canvas 2D + WebAudio · GitHub: FahadIbrahim93/emberfall</div>
+    <div style="margin-top: 16px; border-radius: 12px; overflow: hidden; border: 1px solid var(--border);">
+      <picture>
+        <source srcset="/images/case-studies/emberfall-800.webp" type="image/webp" media="(min-width: 800px)" />
+        <source srcset="/images/case-studies/emberfall-400.webp" type="image/webp" />
+        <img src="/images/case-studies/emberfall-400.webp" alt="EMBERFALL arcade shooter showing bullet patterns and the graze combo meter" loading="lazy" decoding="async" width="1200" height="675" style="width: 100%; height: auto; display: block;" />
+      </picture>
+    </div>
+    <div class="metrics">
+      <div class="metric"><div class="val">8</div><div class="lbl">Worlds</div></div>
+      <div class="metric"><div class="val">5</div><div class="lbl">Named Bosses</div></div>
+      <div class="metric"><div class="val">16</div><div class="lbl">E2E Specs</div></div>
+      <div class="metric"><div class="val">MIT</div><div class="lbl">License</div></div>
+    </div>
+    <p>Zero-build HTML5 canvas shooter where grazing bullets builds the score chain. 8 worlds, 5 named bosses, procedural WebAudio, an offline PWA, and live global and daily leaderboards with optional accounts on Supabase. No bundler — the deployed artifact is the source.</p>
+    <ul>
+      <li>Graze mechanic: near-misses feed a decaying heat meter that multiplies score, so playing close is the skill</li>
+      <li>8 worlds with a wave director and 5 named bosses on multi-phase attack patterns</li>
+      <li>Deterministic simulation core in <code>packages/sim</code>, pinned by golden test vectors in CI</li>
+      <li>46-step CI gate chain: syntax, dead-code, economy parity, API smoke, and full browser E2E</li>
+      <li>Offline-capable PWA with a service worker; the game is fully playable without signing in</li>
+      <li>Global and daily leaderboards on Supabase: email sign-in and a callsign, scores written only through two RPCs, with row-level security, bounds checks and rate limits</li>
+    </ul>
+    <div class="links">
+      <a href="/case-study-emberfall.html">Read Case Study</a>
+      <a href="https://emberfall-game-two.vercel.app/" target="_blank" rel="noopener">Play Live</a>
+      <a href="https://github.com/FahadIbrahim93/emberfall" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+
+  <div class="case">
     <h2>🎮 Insectiles</h2>
     <div class="meta">Sci-fi survival roguelite · React 19 + TypeScript + PixiJS 8 + GSAP · Private repo</div>
     <div style="margin-top: 16px; border-radius: 12px; overflow: hidden; border: 1px solid var(--border);">
       <picture>
         <source srcset="/images/case-studies/insectiles-800.webp" type="image/webp" media="(min-width: 800px)" />
         <source srcset="/images/case-studies/insectiles-400.webp" type="image/webp" />
-        <img src="/images/case-studies/insectiles-400.webp" alt="Insectiles sci-fi roguelite showing insect classes and wave-based combat" loading="lazy" width="1200" height="800" style="width: 100%; height: auto; display: block;" />
+        <img src="/images/case-studies/insectiles-400.webp" alt="Insectiles sci-fi roguelite showing insect classes and wave-based combat" loading="lazy" decoding="async" width="1200" height="800" style="width: 100%; height: auto; display: block;" />
       </picture>
     </div>
     <div class="metrics">
@@ -220,14 +256,14 @@
       <div class="metric"><div class="val">2</div><div class="lbl">Live Hosts</div></div>
       <div class="metric"><div class="val">PWA</div><div class="lbl">Ready</div></div>
     </div>
-    <p>Single-file viral mini-game: dodge the timeline, collect hearts, evolve Nix. Built as a constraint experiment — one HTML file, zero dependencies, instant load, shareable scores.</p>
+    <p>Vanilla single-file HTML/JS mini-game — not React. Dodge the timeline, collect hearts, evolve Nix. One HTML file, zero dependencies, instant load, shareable scores. Live at viral-pet-nix.vercel.app.</p>
     <ul>
       <li>Canvas 2D render loop with WebAudio synthesized SFX</li>
       <li>Optimized for social sharing and short skill sessions</li>
       <li>Deployed on both GitHub Pages and Vercel</li>
     </ul>
     <div class="links">
-      <a href="https://fahadibrahim93.github.io/viral-pet-nix" target="_blank" rel="noopener">Play Live</a>
+      <a href="https://viral-pet-nix.vercel.app" target="_blank" rel="noopener">Play Live</a>
       <a href="https://github.com/FahadIbrahim93/viral-pet-nix" target="_blank" rel="noopener">GitHub</a>
     </div>
   </div>
@@ -275,22 +311,23 @@
       <picture>
         <source srcset="/images/case-studies/jgmart-800.webp" type="image/webp" media="(min-width: 800px)" />
         <source srcset="/images/case-studies/jgmart-400.webp" type="image/webp" />
-        <img src="/images/case-studies/jgmart-400.webp" alt="JG Mart grocery delivery interface showing product catalog and WhatsApp ordering flow" loading="lazy" width="1200" height="800" style="width: 100%; height: auto; display: block;" />
+        <img src="/images/case-studies/jgmart-400.webp" alt="JG Mart grocery delivery interface showing product catalog and WhatsApp ordering flow" loading="lazy" decoding="async" width="1200" height="800" style="width: 100%; height: auto; display: block;" />
       </picture>
     </div>
     <div class="metrics">
-      <div class="metric"><div class="val">1,700</div><div class="lbl">Families</div></div>
+      <div class="metric"><div class="val">1,700</div><div class="lbl">Complex size</div></div>
       <div class="metric"><div class="val">27</div><div class="lbl">Buildings</div></div>
       <div class="metric"><div class="val">4</div><div class="lbl">Clusters</div></div>
       <div class="metric"><div class="val">51%</div><div class="lbl">Margin</div></div>
     </div>
-    <p>Hyperlocal grocery delivery PWA for Japan Garden City, Dhaka. WhatsApp-native ordering, Supabase backend, 51% margin model, zero app friction.</p>
+    <p>Hyperlocal grocery delivery PWA for Japan Garden City, Dhaka. Sized for a 1,700-family residential complex as the pilot target — not a proven usage count. WhatsApp-native ordering, Supabase backend, 51% margin model, zero app friction.</p>
     <ul>
       <li>WhatsApp-first ordering removes app-store friction</li>
       <li>Cluster-based routing across 27 buildings, 4 clusters</li>
       <li>Supabase backend with PostgreSQL + Auth + RPC</li>
       <li>Offline-first PWA with service worker cache v6</li>
       <li>82 products, 10 categories, pre-seed pilot ready</li>
+      <li>Honest status: the repo's CI has been red since Aug 2026 on a bandit security scan and a black formatting check — the app and tests pass, the gates do not</li>
     </ul>
     <div class="links">
       <a href="/article-jgmart-offline-first.html">Read Technical Deep Dive</a>
@@ -311,7 +348,8 @@
     <a href="/article-bugsmasher-architecture.html">BugSmasher Deep Dive</a> · 
     <a href="/article-rollon-ecommerce-architecture.html">RollON Deep Dive</a> · 
     <a href="/article-jgmart-offline-first.html">JG Mart Deep Dive</a> · 
-    <a href="/case-study-insectiles.html">Insectiles</a>
+    <a href="/case-study-insectiles.html">Insectiles</a> · 
+    <a href="/case-study-emberfall.html">EMBERFALL</a>
   </p>
   <p style="margin-top:8px; font-size:11px; color:var(--muted); opacity:0.6;">© 2026 Hope Theory. All rights reserved.</p>
 </footer>
