@@ -44,6 +44,10 @@ DevJourney/
 
 ---
 
+## Professional portfolio and job search
+
+The public portfolio and résumé are maintained under `portfolio/`. Career positioning: Full-Stack Developer | AI Automation & Product Engineering. Target roles include Full-Stack Developer, AI Automation Engineer, and software-focused AI Solutions Engineer. Project claims must distinguish deployed demos, prototypes, and pre-production work.
+
 ## Agency work
 
 Client work for Hope Theory's web agency is planned and built privately (not in this repo). See `AGENTS.md` for the public summary.
