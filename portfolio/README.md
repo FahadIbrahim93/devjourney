@@ -1,56 +1,60 @@
-# fahadibrahim93.github.io
+# Fahad Ibrahim — Professional Portfolio
 
-[![Live Site](https://img.shields.io/badge/live-fahadibrahim93.github.io-c8a97e?style=flat-square)](https://fahadibrahim93.github.io)
-[![Validate](https://img.shields.io/badge/validate.py-18%20pages%20pass-34d399?style=flat-square)](validate.py)
+**Career positioning:** Full-Stack Developer | AI Automation & Product Engineering  
+**Location:** Dhaka, Bangladesh (UTC+6) · Open to eligible remote opportunities.
 
-Portfolio of **Fahad Ibrahim** — full-stack developer (React 19, TypeScript, Supabase, Firebase) and technical founder at Hope Theory. Static site, zero build step, deployed on GitHub Pages.
+[Live portfolio](https://fahadibrahim93.github.io) · [Web résumé](https://fahadibrahim93.github.io/resume.html) · [PDF résumé](https://fahadibrahim93.github.io/Fahad_Ibrahim_Resume.pdf) · [GitHub](https://github.com/FahadIbrahim93) · [LinkedIn](https://linkedin.com/in/hopetheory-)
 
-**→ [Visit the live site](https://fahadibrahim93.github.io)**
+## Professional focus
 
----
+I design, build, test, document, and deploy web products and practical workflow-automation systems. My strongest demonstrated areas are React/TypeScript application engineering, Python automation prototypes, API and database integration, data modeling, automated testing, CI/CD, and offline-first product design.
 
-## What's inside
+Target roles: Full-Stack Developer, AI Automation Engineer, AI Solutions Engineer (software/workflow integration focus), and product-focused software engineering roles. Project coordination and technical delivery are supporting strengths; this profile does not claim formal enterprise programme-management experience or deep ML/model-training specialization.
 
-| Section | Pages |
-|---|---|
-| **Case studies** | [BugSmasher](https://fahadibrahim93.github.io/case-study-bugsmasher.html) (678 tests, anti-cheat leaderboards) · [RollON](https://fahadibrahim93.github.io/case-study-rollon.html) (config-driven e-commerce) · [JG Mart](https://fahadibrahim93.github.io/case-study-jgmart.html) (offline-first grocery PWA) · [Insectiles](https://fahadibrahim93.github.io/case-study-insectiles.html) (PixiJS roguelite) |
-| **Technical articles** | [Game engine architecture](https://fahadibrahim93.github.io/article-bugsmasher-architecture.html) · [E-commerce at scale](https://fahadibrahim93.github.io/article-rollon-ecommerce-architecture.html) · [Offline-first PWA](https://fahadibrahim93.github.io/article-jgmart-offline-first.html) |
-| **Services** | [Full-stack development](https://fahadibrahim93.github.io/services/fullstack.html) · [AI agent integration](https://fahadibrahim93.github.io/services/ai-agents.html) · [Bengali AI services](https://fahadibrahim93.github.io/services/bengali-ai.html) |
-| **Hire me** | [Web résumé](https://fahadibrahim93.github.io/resume.html) · [PDF résumé](https://fahadibrahim93.github.io/resume-pdf.html) |
+## Selected work
 
-## Engineering highlights
+| Project | What it demonstrates | Status / boundary |
+|---|---|---|
+| [AI Lead Hunter](https://fahadibrahim93.github.io/case-study-ai-lead-hunter.html) | Python CLI/dashboard, prospect workflow, evidence records, heuristic scoring, demo/ROI asset generation, human approval | Experimental prototype; discovery is seeded/manual, demos are scripted, and production security work remains |
+| [BugSmasher](https://fahadibrahim93.github.io/case-study-bugsmasher.html) | React 19, TypeScript, Firebase, Canvas 2D, server-validated score flow, PWA, testing | Deployed browser game; verify current CI figures before quoting metrics |
+| [RollON](https://fahadibrahim93.github.io/case-study-rollon.html) | React 19, TypeScript, Vite, state management, validation, accessibility, unit/E2E tests | E-commerce demonstration; checkout is not connected to live payments |
+| [JG Mart](https://fahadibrahim93.github.io/case-study-jgmart.html) | Bilingual PWA, Supabase/PostgreSQL, offline caching, WhatsApp-native order workflow | Pilot concept / prototype; no proven adoption claim |
+| Hishab Sathi | Bangla-first bookkeeping, local-first ledger, IndexedDB, inventory and dues | Pre-production prototype |
+| HTL ServeAI | Next.js, Supabase/PostgreSQL, tenant-scoped access and RLS foundation | Pre-production foundation |
 
-- **Performance**: WebP-first images with responsive srcset, non-blocking fonts, deferred JS — 53% image payload reduction, 42% JS reduction
-- **SEO**: JSON-LD structured data (Person / TechArticle / CreativeWork), canonical URLs, complete og:image coverage, 17-URL sitemap
-- **Accessibility**: WCAG 2.1 AA — declared language, single-h1 hierarchy, alt coverage, keyboard-first
-- **Quality gate**: `python validate.py` — structural validation across all 18 pages (broken refs, corruption, missing tags). Exit 1 on any failure.
+## Technical toolkit
 
-## Repo structure
+- **Languages:** TypeScript, JavaScript, Python, SQL, HTML, CSS
+- **Frontend:** React, Next.js, Vite, Tailwind CSS, TanStack Query, Zustand, Redux Toolkit
+- **Backend & data:** Node.js, Express, FastAPI, REST APIs, PostgreSQL, Supabase, Firebase, SQLite, IndexedDB
+- **Quality & delivery:** Vitest, Playwright, Jest, Supertest, Zod, Docker, GitHub Actions, CI/CD, accessibility, PWA
+- **Automation:** Python CLI/dashboard workflows, evidence tracking, validation, API integrations, human-in-the-loop review
 
-```
-├── index.html              # Homepage
-├── case-studies.html       # Case study index
-├── case-study-*.html       # Individual case studies (4)
-├── article-*.html          # Technical deep dives (3)
-├── services/               # Service pages (3)
-├── resume.html / resume-pdf.html
-├── images/                 # WebP assets + SVG logo system
-├── js/                     # Vendored GSAP/Lenis/Three.js + site scripts
-├── content-queue/          # Social post drafts
-└── validate.py             # Structural validator (run after any bulk edit)
-```
+## How I work
 
-## Source of truth
+- Turn an ambiguous product goal into scope, architecture notes, data models, and acceptance criteria.
+- Build in small, testable increments and document important technical decisions.
+- Treat testing, security, accessibility, and release readiness as engineering work—not afterthoughts.
+- Describe prototypes and production deployments accurately; do not claim unmeasured business outcomes.
 
-Canonical content lives in [FahadIbrahim93/devjourney](https://github.com/FahadIbrahim93/devjourney) (`portfolio/`). This repo is the live deployment — copy final files here rather than editing directly.
+## Portfolio links
+
+- [Selected work](https://fahadibrahim93.github.io/#work)
+- [Case studies](https://fahadibrahim93.github.io/case-studies.html)
+- [Technical writing](https://fahadibrahim93.github.io/writing.html)
+- [Services](https://fahadibrahim93.github.io/services.html)
+- [Web résumé](https://fahadibrahim93.github.io/resume.html)
+- [Download PDF résumé](https://fahadibrahim93.github.io/Fahad_Ibrahim_Resume.pdf)
+
+## Repository structure
+
+`portfolio/` is the canonical source for the static portfolio site. The separate `FahadIbrahim93.github.io` repository is the GitHub Pages deployment copy.
+
+Run `python3 validate.py` in the deployment repository and review the diff before publishing.
 
 ## Contact
 
 - Email: hopetheorybd@gmail.com
 - GitHub: [@FahadIbrahim93](https://github.com/FahadIbrahim93)
-- LinkedIn: [/in/hopetheory-](https://linkedin.com/in/hopetheory-)
-- X: [@hopetheory__](https://x.com/hopetheory__)
-
----
-
-*"Never GIVE UP on your HOPES"* — Hope Theory
+- LinkedIn: [linkedin.com/in/hopetheory-](https://linkedin.com/in/hopetheory-)
+- Portfolio: [fahadibrahim93.github.io](https://fahadibrahim93.github.io)
